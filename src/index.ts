@@ -1,0 +1,16 @@
+export { analyze, audit, buildTrimmed, estimateTokens, verdictSentence, LINE_CEILING, LINE_TARGET, CHARS_PER_TOKEN } from "./audit.js";
+export type { AuditLine, AuditResult, AuditStats, Verdict } from "./audit.js";
+export { scanProject, parseJsonc, parseTomlLite } from "./init/scan.js";
+export type { ProjectKind, ProjectScan } from "./init/scan.js";
+export { renderAgentsMd, renderClaudeMd, renderCursorMdc, renderAgentFile, FORMAT_PATHS } from "./init/render.js";
+export type { AgentFileFormat } from "./init/render.js";
+export { SpecpackClient } from "./client.js";
+export type { SpecpackClientOptions } from "./client.js";
+export { SpecpackError } from "./errors.js";
+export type { SpecpackErrorCode } from "./errors.js";
+export { isVisible, parseAnswer, runQuestionnaire, formatQuestion } from "./questionnaire.js";
+export { findAgentFiles, writeFiles, specFiles, safeJoin, FileConflictError } from "./files.js";
+export { configPath, resolveSettings, DEFAULT_BASE_URL } from "./config.js";
+export { PROJECT_TYPE_IDS } from "./types.js";
+export type * from "./types.js";
+export { VERSION } from "./version.js";
