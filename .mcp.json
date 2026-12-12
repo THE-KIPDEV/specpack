@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "specpack": { "command": "npx", "args": ["-y", "specpack", "mcp"] }
+  }
+}
